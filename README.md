@@ -140,4 +140,4 @@ exampleSite/      示例站点
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0)
